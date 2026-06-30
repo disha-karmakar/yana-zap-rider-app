@@ -1,0 +1,4 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.ZapRider" parent="Theme.Material3.Dark.NoActionBar" />
+</resources>

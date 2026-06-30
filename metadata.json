@@ -1,0 +1,6 @@
+{
+  "name": "ZAP Rider",
+  "description": "ZAP Rider - A premium offline-first EV rental and booking experience",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
